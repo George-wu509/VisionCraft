@@ -1,0 +1,32 @@
+# vision-craft/environment.yml
+
+name: vision-craft
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.2.0
+  - torchvision=0.17.0
+  - torchaudio=2.2.0
+  - pytorch-cuda=12.1
+  - pip
+  - jupyter
+  - notebook
+  - pip:
+      - transformers>=4.38.0
+      - diffusers>=0.26.0
+      - timm>=0.9.12
+      - opencv-python>=4.9.0
+      - matplotlib>=3.8.0
+      - scikit-learn>=1.4.0
+      - groundingdino-py
+      - segment-anything-2
+      # 注意: Cutie 和影片修復模型可能需要從 GitHub 直接安裝
+      # 使用者需要遵循其官方 repo 的指示
+      # - git+https://github.com/hkchengrex/Cutie.git
+      # - git+https://github.com/some-video-inpainting/repo.git
+      - accelerate # for diffusers
+      - Pillow
