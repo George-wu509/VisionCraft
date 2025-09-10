@@ -1,4 +1,4 @@
-# VisionCraft: Open-Vocabulary Object Tracking and Segmentation in Dynamic Video Scenes
+# VisionCraft: Open-Vocabulary Object Tracking and Segmentation in Dynamic Video Scenes using DINOv3
 
 In the current AI landscape, numerous powerful models exist for specific visual tasks, but integrating them into a cohesive and robust system is a significant challenge. VisionCraft solves this problem by providing a single, high-level API that orchestrates cutting-edge models for zero-shot, open-vocabulary perception and editing. Whether you want to segment an object from a text prompt, track it through a dynamic video scene, or replace it entirely using generative AI, VisionCraft provides the tools to do so with just a few lines of code.
 
